@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9妖_9妖官网_东方幻想角色社区</title>
+<meta name="description" content="9妖是东方幻想角色社区，汇集9妖角色设定、故事世界观、同人创作与活动资讯，为幻想爱好者提供长期陪伴与创作交流。">
+<meta name="keywords" content="9妖,9妖官网,东方幻想,角色社区,9妖世界观">
+<link rel="canonical" href="https://example.com/9yao/">
+<style>
+:root{
+  --brand:#5b3fa8;
+  --brand-2:#8b5cf6;
+  --brand-3:#c4b5fd;
+  --accent:#e8793b;
+  --ink:#1f1a2e;
+  --ink-2:#4a4359;
+  --muted:#77708a;
+  --line:#e6e1f2;
+  --surface:#ffffff;
+  --surface-2:#f7f4fd;
+  --surface-3:#efe9fb;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(34,24,66,.10);
+  --shadow-2:0 18px 50px rgba(34,24,66,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fbf9ff 0%,#f5f1fd 42%,#fbf9ff 100%);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{
+  width:min(1180px,92vw);
+  margin-inline:auto;
+}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99;
+}
+.skip-link:focus{left:12px;top:12px;border-radius:10px}
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:70px;
+}
+.logo{
+  font-size:clamp(1.35rem,2.4vw,1.7rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(91,63,168,.35);
+}
+.main-nav{margin-left:auto}
+.nav-list{
+  list-style:none;margin:0;padding:0;
+  display:flex;align-items:center;gap:.35rem;
+}
+.nav-list a{
+  display:inline-block;padding:.5rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--surface-3);color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:46px;height:46px;border-radius:13px;
+  border:1px solid var(--line);background:var(--surface);
+  cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{
+  display:block;width:20px;height:2px;background:var(--ink);position:relative;
+}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+  transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(46vw 46vw at 82% 18%,rgba(139,92,246,.22),transparent 62%),
+    radial-gradient(40vw 40vw at 8% 78%,rgba(232,121,59,.16),transparent 60%);
+}
+.hero-grid{
+  display:grid;gap:clamp(1.6rem,4vw,3rem);
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--surface);border:1px solid var(--line);
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.08em;
+  padding:.4rem .9rem;border-radius:999px;box-shadow:var(--shadow);
+}
+h1{
+  font-size:clamp(2.1rem,5.4vw,3.5rem);
+  line-height:1.18;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{
+  color:var(--ink-2);font-size:clamp(1rem,1.35vw,1.12rem);
+  max-width:46ch;margin:0 0 1.5rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;box-shadow:0 10px 26px rgba(91,63,168,.32);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(91,63,168,.4);color:#fff}
+.btn-ghost{
+  background:var(--surface);color:var(--brand);border-color:var(--brand-3);
+}
+.btn-ghost:hover{background:var(--surface-3);transform:translateY(-2px)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.5rem;
+  border-top:1px dashed var(--brand-3);
+}
+.stat b{
+  display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.2;color:var(--brand);
+  font-variant-numeric:tabular-nums;
+}
+.stat span{font-size:.84rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-2);border:1px solid #fff;
+  background:linear-gradient(160deg,#2c2250,#5b3fa8 55%,#8b5cf6);
+  aspect-ratio:4/3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.9}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;
+  background:rgba(255,255,255,.94);border-radius:14px;
+  padding:.6rem .9rem;font-size:.84rem;font-weight:700;color:var(--ink);
+  box-shadow:var(--shadow);backdrop-filter:blur(6px);
+}
+/* ---------- Section basics ---------- */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.section-head{
+  max-width:62ch;margin:0 auto clamp(1.6rem,3.5vw,2.6rem);text-align:center;
+}
+.section-tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);background:#fbeee6;padding:.28rem .8rem;border-radius:999px;
+}
+h2{
+  font-size:clamp(1.6rem,3.4vw,2.25rem);line-height:1.28;margin:.7rem 0 .6rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:clamp(1.08rem,1.7vw,1.22rem);margin:.2rem 0 .5rem;line-height:1.4}
+/* ---------- About / story ---------- */
+.story-grid{
+  display:grid;gap:clamp(1.4rem,3vw,2.4rem);
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;
+}
+.story-media{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:var(--surface);border:1px solid var(--line);
+}
+.story-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.story-text p{color:var(--ink-2)}
+.pill-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.pill-list li{
+  display:flex;gap:.65rem;align-items:flex-start;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.65rem .9rem;font-size:.94rem;color:var(--ink-2);
+}
+.pill-list li::before{
+  content:"◆";color:var(--brand-2);font-size:.7rem;line-height:1.9;
+}
+/* ---------- Filter + cards ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.72rem 1rem .72rem 2.5rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  font-size:.95rem;box-shadow:var(--shadow);
+}
+.search-wrap input::placeholder{color:var(--muted)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.05rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .18s;
+}
+.chip:hover{transform:translateY(-1px);border-color:var(--brand-3)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card-grid{
+  display:grid;gap:clamp(1rem,2.2vw,1.5rem);
+  grid-template-columns:repeat(auto-fit,minmax(265px,1fr));
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-2);border-color:var(--brand-3)}
+.card:focus-within{border-color:var(--brand)}
+.card-top{position:relative}
+.card-top img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-top img{transform:scale(1.04)}
+.card-tag{
+  position:absolute;left:12px;top:12px;
+  background:rgba(31,26,46,.78);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.24rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line);
+  font-size:.84rem;color:var(--muted);
+}
+.actions{display:flex;gap:.45rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:600;
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .18s;
+}
+.icon-btn:hover{transform:translateY(-1px);border-color:var(--brand-3);color:var(--brand)}
+.icon-btn.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{
+  display:none;text-align:center;color:var(--muted);
+  padding:2.4rem 1rem;border:1px dashed var(--brand-3);border-radius:var(--radius);background:var(--surface);
+}
+/* ---------- Timeline / news ---------- */
+.timeline{
+  position:relative;margin-top:1rem;
+  display:grid;gap:1rem;
+}
+.timeline::before{
+  content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand-3),transparent);
+}
+.tl-item{
+  position:relative;padding:1rem 1.15rem 1rem 2.9rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow-2)}
+.tl-item::before{
+  content:"";position:absolute;left:7px;top:1.35rem;width:16px;height:16px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));border:3px solid #fff;
+  box-shadow:0 0 0 2px var(--brand-3);
+}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.tl-item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:880px;margin-inline:auto}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);overflow:hidden;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-3)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.2rem;font-weight:700;
+  position:relative;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--surface-3);color:var(--brand);font-weight:800;transition:transform .25s,background .25s;
+}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg);background:var(--brand);color:#fff}
+.faq .faq-a{padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.94rem}
+/* ---------- CTA ---------- */
+.cta-panel{
+  background:linear-gradient(135deg,#2c2250,#5b3fa8 55%,#8b5cf6);
+  color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;gap:1.6rem;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  align-items:center;box-shadow:var(--shadow-2);position:relative;overflow:hidden;
+}
+.cta-panel::after{
+  content:"";position:absolute;right:-80px;bottom:-110px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,121,59,.42),transparent 70%);
+}
+.cta-panel h2{margin-top:0}
+.cta-panel p{color:rgba(255,255,255,.86);margin:0}
+.cta-form{
+  display:grid;gap:.7rem;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.cta-form label{font-size:.84rem;font-weight:700;color:#fff}
+.cta-form input{
+  width:100%;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.94);color:var(--ink);font-size:.94rem;
+}
+.cta-form .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-form .btn-primary:hover{background:#f2ecff;color:var(--brand)}
+.form-hint{font-size:.8rem;color:rgba(255,255,255,.8);min-height:1.2em}
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#1b1630;color:#cfc8e6;margin-top:clamp(1.6rem,4vw,2.6rem);
+  padding:clamp(2rem,5vw,3rem) 0 1.2rem;
+}
+.footer-grid{
+  display:grid;gap:1.8rem;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));
+}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#cfc8e6}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem}
+.footer-brand p{font-size:.92rem;max-width:38ch;margin:.7rem 0 0}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#a79fca;
+}
+/* ---------- Toast & back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-2);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--brand-3);background:var(--surface);color:var(--brand);
+  font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;aspect-ratio:16/9}
+  .story-grid{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px}
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-2);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav-list a{padding:.75rem .9rem;border-radius:12px}
+  .hero-stats{gap:1.1rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{max-width:none}
+  .cta-panel{padding:1.6rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.22rem}
+  .logo-mark{width:34px;height:34px;font-size:.9rem}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"9妖",
+      "url":"https://example.com/9yao/",
+      "description":"9妖是面向东方幻想爱好者的角色社区，提供角色设定、世界观档案与同人创作交流。",
+      "sameAs":["https://example.com/9yao/community"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"9妖",
+      "url":"https://example.com/9yao/",
+      "inLanguage":"zh-CN",
+      "description":"9妖官网，聚焦9妖角色设定、东方幻想世界观与创作社群。",
+      "publisher":{"@type":"Organization","name":"9妖"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9妖首页">
+      <span class="logo-mark" aria-hidden="true">9</span>9妖
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about" class="active">关于9妖</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">东方幻想 · 角色社区</span>
+        <h1 id="heroTitle"><span class="hl">9妖</span>：把幻想角色写进真实的世界</h1>
+        <p class="hero-lead">9妖是一个以东方幻想为底色的角色社区。我们为每一个被认真塑造的角色建立档案，记录他们的来历、脾性与执念，也让写作者、绘师与读者在同一片场域里相遇。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">浏览角色档案</a>
+          <a class="btn btn-ghost" href="#join">加入9妖社群</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>在档角色</span></div>
+          <div class="stat"><b>42</b><span>设定主题</span></div>
+          <div class="stat"><b>9,600+</b><span>创作者与读者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80" alt="9妖幻想世界中的紫色夜雾与远山剪影" loading="eager" width="1200" height="900">
+        <span class="hero-badge">9妖 · 世界观资料库持续更新</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">关于 9妖</span>
+        <h2 id="aboutTitle">一个为角色而生的幻想写作场</h2>
+        <p>9妖不追求宏大叙事的热闹，更在意角色在细节里的呼吸感：一句迟疑的台词、一次不合时宜的回头。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=80" alt="9妖创作者在夜间灯下整理角色设定笔记" loading="lazy" width="1100" height="760">
+        </div>
+        <div class="story-text">
+          <h3>从一份手写设定开始</h3>
+          <p>9妖的核心是一套开放的档案体系。每个角色都有独立的编号、来历、能力边界与关系网络，作者可以自由补充，读者可以顺着关系线一路读下去。我们相信，被记录下来的角色不会轻易消失。</p>
+          <p>社区内的写作、绘画与讨论彼此关联。一份新的角色设定往往会引出新的故事片段、插画提案和活动邀约，让9妖的世界观在日常里逐步长成。</p>
+          <ul class="pill-list">
+            <li>角色档案公开可查，设定修改留痕，方便后续创作对照。</li>
+            <li>每季发布主题创作征集，支持小说、绘卷与语音短篇。</li>
+            <li>9妖社群成员可参与世界观议题投票，共同决定新区域走向。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="rolesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">角色档案</span>
+        <h2 id="rolesTitle">9妖角色档案库</h2>
+        <p>用关键词或标签快速定位你感兴趣的角色，点赞表示你愿意继续读到他们的后续。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label class="skip-link" for="roleSearch">搜索角色</label>
+          <input id="roleSearch" type="search" placeholder="搜索角色名、能力或标签…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="妖族" aria-pressed="false">妖族</button>
+          <button class="chip" data-filter="执灯者" aria-pressed="false">执灯者</button>
+          <button class="chip" data-filter="记录官" aria-pressed="false">记录官</button>
+          <button class="chip" data-filter="游方" aria-pressed="false">游方</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="roleGrid">
+        <article class="card" data-tags="妖族 执灯者" data-name="青鸦">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="9妖角色青鸦在雾林中的角色剧照" loading="lazy" width="800" height="500">
+            <span class="card-tag">妖族</span>
+          </div>
+          <div class="card-body">
+            <h3>青鸦 · 执灯者</h3>
+            <p>夜行于旧驿道，以灯火引渡迷途者。能力与光有关，但每次点灯都要消耗一段记忆，因此他从不问来者的名字。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-017</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">128</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="记录官 游方" data-name="白砚">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="9妖角色白砚在石桥边记录见闻的画风呈现" loading="lazy" width="800" height="500">
+            <span class="card-tag">记录官</span>
+          </div>
+          <div class="card-body">
+            <h3>白砚 · 行旅记录官</h3>
+            <p>随身携带三支笔与一本会自己翻页的册子。她记录的不是事实，而是人们讲述事实时的犹豫与偏爱。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-023</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">96</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="妖族 游方" data-name="赤棠">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=80" alt="9妖角色赤棠与秋日红叶的意象场景" loading="lazy" width="800" height="500">
+            <span class="card-tag">游方</span>
+          </div>
+          <div class="card-body">
+            <h3>赤棠 · 游方药者</h3>
+            <p>以花叶入药，性情爽利，说话像快刀。她能医好大多数伤口，唯独对离别束手无策，于是把离别写成药引。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-041</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">154</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="记录官 妖族" data-name="墨绀">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="9妖角色墨绀居于幽暗林间的设定图" loading="lazy" width="800" height="500">
+            <span class="card-tag">记录官</span>
+          </div>
+          <div class="card-body">
+            <h3>墨绀 · 残卷整理者</h3>
+            <p>负责修补9妖档案库中被磨损的条目。他从不补全缺失的人名，只留空白，因为他认为空白也是角色的一部分。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-058</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">73</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="执灯者 游方" data-name="霜钟">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80" alt="9妖角色霜钟走过晨雾田野的行走片段" loading="lazy" width="800" height="500">
+            <span class="card-tag">执灯者</span>
+          </div>
+          <div class="card-body">
+            <h3>霜钟 · 巡夜执灯者</h3>
+            <p>钟声在他经过的地方晚半息。他更习惯用手势与人交谈，语言留给需要被郑重说出的告别。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-066</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">112</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="妖族 记录官" data-name="雀衔">
+          <div class="card-top">
+            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=800&q=80" alt="9妖角色雀衔立于山脊之上的插画场景" loading="lazy" width="800" height="500">
+            <span class="card-tag">妖族</span>
+          </div>
+          <div class="card-body">
+            <h3>雀衔 · 抄录学徒</h3>
+            <p>把人们说过的话抄成纸条，再折成鸟放飞。她的档案里没有完整故事，只有一地散落的句子，拼起来才是她。</p>
+            <div class="card-meta">
+              <span>档案编号 Y-079</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">88</span></button>
+                <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的9妖角色，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">社区动态</span>
+        <h2 id="newsTitle">9妖近况与创作计划</h2>
+        <p>从设定修订到线下聚会，9妖的每一点变化都记录在这里。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-date">2026 / 12 / 18</div>
+          <h3>年度设定总校对完成</h3>
+          <p>本轮共修订37条角色档案，重写了「旧驿道」与「无灯港」两处地理设定，并统一了妖族的能力代价描述方式，方便后续创作引用。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026 / 11 / 02</div>
+          <h3>冬季主题征集「迟到的灯」开启</h3>
+          <p>面向9妖社群成员征集短篇与插画，主题围绕错过、迟来与守候。投稿作品将进入角色档案的关联阅读区，与对应角色条目互相链接。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026 / 09 / 21</div>
+          <h3>9妖创作者夜谈第三期</h3>
+          <p>本期讨论「角色为什么会说谎」。结论并不统一，但大家一致同意：谎言是角色给自己留的退路，写作者要做的只是把退路画出来。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026 / 07 / 15</div>
+          <h3>档案检索功能升级</h3>
+          <p>新增标签组合筛选与关键词即时提示。读者可以按角色种族、身份与关系线交叉检索，查找9妖档案的效率明显提高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2 id="faqTitle">关于9妖，你可能想问</h2>
+        <p>点击问题展开答案，了解9妖角色档案与社群参与方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9妖是什么？和一般写作社区有什么区别？</summary>
+          <div class="faq-a">9妖是以角色档案为核心的东方幻想创作社区。与按文章分类的社区不同，9妖以角色为索引：同一角色的小说、插画、设定修订会被汇总到同一份档案下，读者可以沿着角色关系线阅读，也能清楚看到设定在不同创作里的延续。</div>
+        </details>
+        <details>
+          <summary>普通人可以投稿9妖角色档案吗？</summary>
+          <div class="faq-a">可以。9妖的档案库对所有注册成员开放投稿，首次投稿需要提交一份基础设定，并通过社区协作流程完成一次互评。通过后角色会获得唯一编号，之后可以持续补充故事与插画。</div>
+        </details>
+        <details>
+          <summary>9妖的场地与活动是否需要预约？</summary>
+          <div class="faq-a">线下创作夜谈每期名额有限，需要提前在社群公告中登记。9妖日常的档案阅读与线上讨论不需要预约，只要成为成员即可参与。</div>
+        </details>
+        <details>
+          <summary>角色设定发生冲突时，9妖如何处理？</summary>
+          <div class="faq-a">9妖采用留痕机制。设定修改会保留版本记录，如出现不一致，由该角色的创作协作者协商出一条兼容方案，并在档案中注明取舍理由，避免后续创作误用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2 id="joinTitle">加入9妖，让角色被真正记住</h2>
+          <p>留下邮箱，我们会把最新的9妖角色档案更新、主题征集与线下夜谈通知发给你。不定期，不打扰，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinEmail">你的邮箱</label>
+          <input id="joinEmail" name="email" type="email" placeholder="name@example.com" required>
+          <div class="form-hint" id="formHint" role="status" aria-live="polite"></div>
+          <button class="btn btn-primary" type="submit">订阅9妖动态</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>9妖</h4>
+        <p>9妖是以东方幻想为底色的角色社区，持续记录角色设定、世界观与同人创作，让每一次落笔都有回响。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">关于9妖</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区参与</h4>
+        <ul class="footer-links">
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#roles">关键词检索角色</a></li>
+          <li><a href="#news">主题创作征集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9妖 · 保留所有权利</span>
+      <span>内容为9妖社区档案与创作交流记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var search = document.getElementById('roleSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = (search ? search.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var qOk = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyNote) emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if (search) {
+    search.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.like-count');
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      if (on) showToast('已为这位9妖角色点亮');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的9妖收藏' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('joinForm');
+  var hint = document.getElementById('formHint');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('joinEmail');
+      var val = email.value.trim();
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if (!valid) {
+        hint.textContent = '请输入有效的邮箱地址，方便我们发送9妖动态。';
+        hint.style.color = '#ffd8c2';
+        email.focus();
+        return;
+      }
+      hint.textContent = '订阅成功，9妖的最新动态会送到你的邮箱。';
+      hint.style.color = '#c9f5d8';
+      form.reset();
+      showToast('已订阅9妖动态');
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    if (!backTop) return;
+    backTop.classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+  if (backTop) {
+    backTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 当前导航高亮 */
+  var sections = ['about', 'roles', 'news', 'faq', 'join'].map(function (id) {
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  function highlight() {
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function (s) {
+      if (s && s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, { passive: true });
+  highlight();
+})();
+</script>
+</body>
+</html>
