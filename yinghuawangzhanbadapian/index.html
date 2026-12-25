@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花网站大片ppt视频_樱花PPT视频模板资源_樱花主题演示视觉素材</title>
+<meta name="description" content="樱花网站大片ppt视频资源站，提供樱花主题PPT模板、动态视频背景、大片风格演示素材与排版技巧，支持在线预览与筛选，快速做出高级感樱花演示页面。">
+<meta name="keywords" content="樱花网站,大片ppt视频,樱花PPT,樱花视频模板,PPT背景视频,樱花主题演示">
+<meta name="theme-color" content="#d94f7a">
+<link rel="canonical" href="https://www.yinghua-ppt.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="樱花网站大片ppt视频_樱花PPT视频模板资源">
+<meta property="og:description" content="樱花主题大片级PPT模板与动态视频背景，在线筛选、预览与收藏，快速制作高级感演示页面。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --pink:#d94f7a;
+  --pink-deep:#a83358;
+  --pink-soft:#fde8ee;
+  --indigo:#2c3554;
+  --ink:#20263a;
+  --muted:#5f6880;
+  --line:#e3e7f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(44,53,84,.10);
+  --shadow-hover:0 16px 40px rgba(168,51,88,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{
+  width:92%;
+  max-width:1180px;
+  margin:0 auto;
+}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--pink);color:#fff;padding:.6rem 1rem;z-index:999;
+}
+.skip:focus{left:1rem}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--pink-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.75rem;height:.75rem;border-radius:50% 50% 50% 0;
+  background:linear-gradient(135deg,var(--pink),#f6a2bd);
+  transform:rotate(-45deg);
+  box-shadow:0 0 0 .25rem var(--pink-soft);
+}
+.nav-toggle{
+  display:none;
+  background:var(--pink-soft);
+  border:1px solid #f3c6d5;
+  color:var(--pink-deep);
+  border-radius:10px;
+  padding:.45rem .7rem;
+  font-size:1rem;
+  line-height:1;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--muted);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--pink-soft);color:var(--pink-deep)}
+.nav-links a[aria-current="true"]{background:var(--pink);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,79,122,.20),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(44,53,84,.14),transparent 45%),
+    linear-gradient(160deg,#fff 0%,#f6f0f7 55%,#fde8ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.08fr .92fr;
+  gap:2.5rem;align-items:center;padding:3.8rem 0 4.2rem;
+}
+.hero-badge{
+  display:inline-block;font-size:.82rem;font-weight:700;
+  color:var(--pink-deep);background:rgba(255,255,255,.75);
+  border:1px solid #f3c6d5;border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--pink-deep)}
+.hero-lead{color:var(--muted);font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 8px 22px rgba(217,79,122,.35)}
+.btn-primary:hover{background:var(--pink-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--pink-deep);border-color:#f0bfd0}
+.btn-ghost:hover{background:var(--pink-soft);transform:translateY(-2px)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s}
+.hero-media:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.4rem 1.2rem .9rem;color:#fff;font-size:.88rem;
+  background:linear-gradient(transparent,rgba(32,38,58,.82));
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:30rem}
+.stat{background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--pink-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-tag{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--pink);margin:0 0 .5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter + grid */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:700;
+  transition:all .2s;
+}
+.chip:hover{border-color:#f0bfd0;color:var(--pink-deep)}
+.chip.active{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.cards{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f0bfd0}
+.card-media{position:relative;overflow:hidden;background:#f2f3f9}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag-badge{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:800;
+  background:rgba(255,255,255,.92);color:var(--pink-deep);
+  padding:.2rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.45rem;margin-top:.9rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:10px;padding:.4rem .5rem;font-size:.8rem;font-weight:700;
+  transition:all .2s;display:flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:#f0bfd0;color:var(--pink-deep);background:#fff6f9}
+.mini-btn[aria-pressed="true"]{background:var(--pink-soft);border-color:#f0bfd0;color:var(--pink-deep)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.3rem;list-style:none;margin:0;padding:0}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:box-shadow .3s,transform .3s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step b{display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;
+  border-radius:50%;background:var(--pink);color:#fff;font-size:.9rem;margin-bottom:.7rem}
+.step h3{font-size:1.02rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.feature-list li{position:relative;padding-left:1.7rem;margin-bottom:.8rem;color:var(--muted);font-size:.95rem}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;
+  border-radius:50% 50% 50% 0;background:var(--pink);transform:rotate(-45deg);
+}
+.feature-list strong{color:var(--ink)}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#f0bfd0;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--pink);font-size:1.2rem;font-weight:800;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--indigo),#3c466d 60%,var(--pink-deep));
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta p{color:#dfe3f2;margin-bottom:0}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:11rem;padding:.75rem 1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);
+  color:#fff;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#c9cee4}
+.subscribe button{
+  border-radius:999px;padding:.75rem 1.4rem;border:0;
+  background:#fff;color:var(--pink-deep);font-weight:800;font-size:.92rem;
+  transition:transform .2s,background .2s;
+}
+.subscribe button:hover{transform:translateY(-2px);background:var(--pink-soft)}
+.form-note{font-size:.82rem;color:#e7b7c8;margin:.6rem 0 0;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#1a2036;color:#b9c0d6;padding:2.8rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid p{font-size:.88rem;margin:0 0 .7rem}
+.footer-links{list-style:none;margin:0;padding:0}
+.footer-links li{margin-bottom:.5rem}
+.footer-links a{font-size:.88rem;transition:color .2s}
+.footer-links a:hover{color:#f6a2bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b93ad;
+}
+.footer-logo{color:#fff;font-weight:800;font-size:1.15rem;display:inline-block;margin-bottom:.6rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--indigo);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--pink);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(217,79,122,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--pink-deep)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3.2rem}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .cta{grid-template-columns:1fr;padding:2.2rem 1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.15rem;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    box-shadow:0 12px 24px rgba(44,53,84,.10);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .stats{grid-template-columns:1fr;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero h1{letter-spacing:0}
+  .cta{padding:1.8rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"樱花网站",
+  "url":"https://www.yinghua-ppt.example/",
+  "inLanguage":"zh-CN",
+  "description":"樱花主题大片PPT与动态视频素材站，提供樱花网站大片ppt视频模板、背景视频与排版范例。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"樱花网站",
+    "url":"https://www.yinghua-ppt.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yinghua-ppt.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">樱花网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#studio" aria-current="true">素材库</a></li>
+        <li><a href="#workflow">制作流程</a></li>
+        <li><a href="#visual">视觉解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">樱花网站大片ppt视频 · 2026 冬季更新</span>
+        <h1>樱花网站：把<em>大片感</em>装进每一页 PPT 与短视频</h1>
+        <p class="hero-lead">樱花网站专注樱花主题的大片级演示素材。我们提供可直接套用的动态视频背景、分镜式排版模板与镜头节奏建议，帮助市场、教育与品牌团队在半天内完成一支有电影质感的樱花演示作品，而不必从零搜集素材。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#studio">浏览樱花素材库</a>
+          <a class="btn btn-ghost" href="#workflow">查看制作流程</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>320+</b><span>樱花模板与视频片段</span></div>
+          <div class="stat"><b>4K</b><span>主流背景视频分辨率</span></div>
+          <div class="stat"><b>12min</b><span>平均成片制作时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1200&q=70" alt="盛开的粉色樱花枝在春日阳光下形成大片级虚化背景" width="1200" height="900" loading="eager">
+        <figcaption>樱花网站大片ppt视频主视觉：逆光樱花与浅景深，用作开场页与结尾页的背景画面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-tag">Studio</p>
+        <h2>樱花主题大片素材库</h2>
+        <p>按用途筛选你需要的樱花网站大片ppt视频资源：从开场封面到转场视频，每一份素材都标注了画幅比例与建议使用场景。</p>
+      </div>
+
+      <label for="searchBox" style="display:block;font-size:.88rem;color:#5f6880;font-weight:700;margin-bottom:.4rem">搜索素材关键词</label>
+      <input id="searchBox" type="search" placeholder="试试输入：转场、4K、开场、竖屏" style="width:100%;max-width:26rem;padding:.65rem 1rem;border:1px solid #e3e7f0;border-radius:999px;font-size:.92rem;margin-bottom:1rem;background:#fff;color:#20263a">
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类型筛选樱花素材">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="ppt" aria-pressed="false">PPT 模板</button>
+        <button class="chip" data-filter="video" aria-pressed="false">视频背景</button>
+        <button class="chip" data-filter="cover" aria-pressed="false">开场封面</button>
+        <button class="chip" data-filter="vertical" aria-pressed="false">竖屏短视频</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="video" data-keywords="4K 背景 视频 花瓣 落英">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="樱花花瓣随风飘落的4K视频背景画面" loading="lazy" width="800" height="500">
+            <span class="tag-badge">视频背景</span>
+          </div>
+          <div class="card-body">
+            <h3>落英飘舞 4K 背景</h3>
+            <p>十六比九画幅，循环播放无接缝，适合放在标题页后方作为低干扰动效背景。</p>
+            <div class="card-meta"><span>00:20 循环</span><span>4K / 30fps</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">186</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ppt" data-keywords="模板 排版 分镜 大片 演示">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=70" alt="以樱花为背景的大片分镜式PPT页面排版示例" loading="lazy" width="800" height="500">
+            <span class="tag-badge">PPT 模板</span>
+          </div>
+          <div class="card-body">
+            <h3>分镜大片排版模板</h3>
+            <p>二十页统一栅格，标题区留白更宽，配套大字标题与细体说明文字，适合品牌年度汇报。</p>
+            <div class="card-meta"><span>20 页</span><span>16:9</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">241</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cover" data-keywords="开场 封面 标题 樱花 大片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=800&q=70" alt="樱花盛开枝头做成的开场封面大标题版式" loading="lazy" width="800" height="500">
+            <span class="tag-badge">开场封面</span>
+          </div>
+          <div class="card-body">
+            <h3>春日开场大标题</h3>
+            <p>左侧竖排大字、右侧樱花特写的对比构图，三秒内抓住注意力，适合活动开场使用。</p>
+            <div class="card-meta"><span>封面页</span><span>可编辑文字</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">132</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vertical" data-keywords="竖屏 短视频 樱花 九比十六 社交">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552975084-6e027cd345c2?auto=format&fit=crop&w=800&q=70" alt="竖屏构图的樱花街景用于社交媒体短视频封面" loading="lazy" width="800" height="500">
+            <span class="tag-badge">竖屏短视频</span>
+          </div>
+          <div class="card-body">
+            <h3>竖屏樱花街景短片</h3>
+            <p>九比十六竖屏，节奏明快，自带字幕安全区，可直接适配社交平台的短片发布。</p>
+            <div class="card-meta"><span>00:15</span><span>1080×1920</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">97</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-keywords="转场 视频 樱花 叠化 镜头">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&fit=crop&w=800&q=70" alt="樱花与山景叠化过渡的转场视频画面" loading="lazy" width="800" height="500">
+            <span class="tag-badge">视频背景</span>
+          </div>
+          <div class="card-body">
+            <h3>花瓣叠化转场包</h3>
+            <p>六组由樱花延伸出的柔和叠化转场，适合把章节页与内容页自然衔接起来。</p>
+            <div class="card-meta"><span>6 组</span><span>带 Alpha</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">204</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ppt" data-keywords="模板 图表 数据 樱花 演示">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465533407271-8e4cef18c0dc?auto=format&fit=crop&w=800&q=70" alt="樱花色调的数据图表页设计样例" loading="lazy" width="800" height="500">
+            <span class="tag-badge">PPT 模板</span>
+          </div>
+          <div class="card-body">
+            <h3>柔粉数据图表页</h3>
+            <p>统一粉色与靛蓝配色，柱状图、环形图与时间轴齐全，数据汇报也能保持大片调性。</p>
+            <div class="card-meta"><span>12 页</span><span>图表可改色</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">158</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cover" data-keywords="结尾 封面 品牌 感谢页">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=800&q=70" alt="樱花枝干前景虚化形成的结尾页背景" loading="lazy" width="800" height="500">
+            <span class="tag-badge">开场封面</span>
+          </div>
+          <div class="card-body">
+            <h3>结尾页留白版式</h3>
+            <p>大面积留白与前景樱花虚化，文字可居中或左下对齐，适合放置联系方式与致谢。</p>
+            <div class="card-meta"><span>结尾页</span><span>含备用配色</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">88</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vertical" data-keywords="竖屏 花絮 幕后 短片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494548162494-384bba4ab999?auto=format&fit=crop&w=800&q=70" alt="竖屏拍摄的樱花微风动态花絮片段" loading="lazy" width="800" height="500">
+            <span class="tag-badge">竖屏短视频</span>
+          </div>
+          <div class="card-body">
+            <h3>微风花絮竖屏片段</h3>
+            <p>手持小幅晃动模拟真实镜头感，适合作为幕后花絮或项目过程中的短动态展示。</p>
+            <div class="card-meta"><span>00:12</span><span>60fps</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-count">75</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-tag">Workflow</p>
+        <h2>四步做出樱花网站大片ppt视频</h2>
+        <p>不必反复推倒重来。把创作拆成画面、节奏、文字、输出四步，每一步都只在做一个小决定。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <b>1</b>
+          <h3>定情绪与画幅</h3>
+          <p>先明确演示场合：大屏汇报用十六比九，社交传播用九比十六。樱花素材的选取从画幅开始，避免后期裁切损失构图。</p>
+        </li>
+        <li class="step">
+          <b>2</b>
+          <h3>铺视频底与慢镜</h3>
+          <p>标题页与章节页放低对比视频底，正文页改用静态樱花图，让视觉节奏有起有落，观众不会因动效过多而疲劳。</p>
+        </li>
+        <li class="step">
+          <b>3</b>
+          <h3>写大字与短句</h3>
+          <p>每页只留一个主标题与一句说明，字号落差拉到二点五倍以上，樱花画面的层次才能被文字衬托出来。</p>
+        </li>
+        <li class="step">
+          <b>4</b>
+          <h3>输出与压缩</h3>
+          <p>导出时把视频码率控制在演示设备可流畅播放的区间，并保留一份静态封面图，便于分享时快速加载。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="visual">
+    <div class="container split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="樱花与暮色天空构成的冷调大片视觉参考画面" loading="lazy" width="1000" height="750">
+      </figure>
+      <div>
+        <p class="section-tag">Visual</p>
+        <h2>大片感从哪里来：樱花视觉解析</h2>
+        <p>很多樱花演示看起来平庸，问题不在素材不够多，而在色调与层次缺少统一。真正高级的画面，往往只保留两种主色：樱花粉与深靛蓝，再用大面积留白把主体托起来。</p>
+        <ul class="feature-list">
+          <li><strong>光比优先：</strong>逆光樱花边缘会自然发亮，与暗部形成层次，比正面平光更能撑起大标题。</li>
+          <li><strong>虚化分层：</strong>前景枝干虚化、中景花朵清晰、背景天空柔和，三层结构让画面立刻有了纵深。</li>
+          <li><strong>低饱和粉：</strong>把粉色饱和度压低一到两成，既保留春日气息，又不至于抢走正文文字的注意力。</li>
+          <li><strong>动态克制：</strong>视频底只做缓慢平移或花瓣飘落，速度越慢，越接近电影镜头的观感。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <p class="section-tag">FAQ</p>
+        <h2>关于樱花素材的常见问题</h2>
+        <p>整理自团队日常被问到最多的问题，帮助你更快决定素材的使用方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>樱花视频背景会不会让页面文字难以阅读？</summary>
+          <p>关键在于对比度控制。建议选择亮度均匀、运动缓慢的片段，并在文字区域叠加一层深色或浅色半透明遮罩，透明度控制在百分之二十到三十五之间，即可兼顾画面感与可读性。</p>
+        </details>
+        <details>
+          <summary>同一份樱花网站素材，能同时用于PPT和短视频吗？</summary>
+          <p>可以。视频片段本身是独立文件，放入演示文稿后按页面比例裁切；用于短视频时重新选择竖屏构图版本，会更适配移动端的观看习惯，避免主体被裁掉。</p>
+        </details>
+        <details>
+          <summary>没有专业剪辑经验，能做出大片效果吗？</summary>
+          <p>可以。大片感更多来自构图与节奏，而不是软件操作复杂度。按封面、章节、正文、结尾四种页面类型各选一张图，再把视频只用在前两类页面上，整体质感就会明显提升。</p>
+        </details>
+        <details>
+          <summary>樱花主题适合哪些内容场景？</summary>
+          <p>品牌春季新品发布、年度总结、校园活动、文旅推介、摄影与设计课程都适用。只要内容本身有“更新”“出发”“新生”这类情绪，樱花视觉就能自然承接。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>每周收到新的樱花网站大片素材</h2>
+          <p>留下邮箱，我们会在每周五发送本周新增的樱花PPT模板、动态背景与排版范例，内容简短，随时可退订。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="your@email.com" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">樱花网站</span>
+        <p>专注樱花网站大片ppt视频的素材与制作方法，为品牌、教育与创作者提供可直接使用的视觉资源与排版建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#studio">樱花素材库</a></li>
+          <li><a href="#workflow">制作流程</a></li>
+          <li><a href="#visual">视觉解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul class="footer-links">
+          <li><a href="#studio">樱花PPT模板</a></li>
+          <li><a href="#studio">樱花视频背景</a></li>
+          <li><a href="#studio">竖屏樱花短片</a></li>
+          <li><a href="#visual">樱花配色方案</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱花网站 · 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function () {
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Nav current state on scroll */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function syncNav() {
+    var pos = window.scrollY + 140;
+    var currentId = 'studio';
+    sections.forEach(function (s) { if (s.offsetTop <= pos) currentId = s.id; });
+    navAnchors.forEach(function (a) {
+      var match = a.getAttribute('href') === '#' + currentId;
+      if (match) { a.setAttribute('aria-current', 'true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  /* Filter + search */
+  var filterBar = document.getElementById('filterBar');
+  var chips = Array.prototype.slice.call(filterBar.querySelectorAll('.chip'));
+  var searchBox = document.getElementById('searchBox');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var q = (searchBox.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cat === activeFilter;
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    var empty = grid.querySelector('.empty-tip');
+    if (visible === 0) {
+      if (!empty) {
+        empty = document.createElement('p');
+        empty.className = 'empty-tip';
+        grid.appendChild(empty);
+      }
+      empty.textContent = '没有找到匹配的樱花素材，试试更短的关键词，或切换上方分类。';
+    } else if (empty) {
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed', 'true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchBox.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* Like */
+  grid.addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      n = pressed ? n - 1 : n + 1;
+      countEl.textContent = n;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.firstChild.nodeValue = pressed ? '♡ ' : '♥ ';
+      toast(pressed ? '已取消点赞' : '感谢点赞，已加入本周热门');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if (favBtn) {
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已从收藏夹移除' : '已收藏到我的樱花素材夹');
+    }
+  });
+
+  /* Subscribe form */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if (!ok) {
+      formNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formNote.style.color = '#ffc9d8';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，周五的樱花素材更新会发送到 ' + v;
+    formNote.style.color = '#bfe7d0';
+    toast('订阅成功，感谢关注樱花网站');
+    emailInput.value = '';
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Scroll listeners */
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      syncNav();
+      if (window.scrollY > 500) { toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }, { passive: true });
+
+  syncNav();
+})();
+</script>
+</body>
+</html>
