@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai生成视频神器_智能视频创作工具_文生视频平台</title>
+<meta name="description" content="ai生成视频神器提供文生视频、图生视频与智能剪辑能力，覆盖脚本、分镜、配音、字幕与成片导出，帮助创作者高效完成短视频与宣传片制作。">
+<meta name="keywords" content="ai生成视频神器,智能视频创作工具,文生视频平台,AI视频生成">
+<meta name="author" content="ai生成视频神器">
+<link rel="canonical" href="https://www.aividtool.example/">
+<meta property="og:title" content="ai生成视频神器_智能视频创作工具_文生视频平台">
+<meta property="og:description" content="从一句描述到一条成片，ai生成视频神器让智能视频创作更简单，支持多种比例与风格。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai生成视频神器",
+  "url": "https://www.aividtool.example/",
+  "description": "ai生成视频神器，专注文生视频、图生视频与智能剪辑的一站式智能视频创作工具。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aividtool.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ai生成视频神器",
+  "url": "https://www.aividtool.example/",
+  "logo": "https://www.aividtool.example/logo.svg",
+  "foundingDate": "2023",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@aividtool.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f6feb;
+  --primary-dark:#1550b3;
+  --primary-soft:#e8f0ff;
+  --accent:#0ea88a;
+  --accent-soft:#e2f7f2;
+  --ink:#16233a;
+  --ink-2:#3a4a66;
+  --muted:#6b7a94;
+  --line:#dbe4f0;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,35,58,.08);
+  --shadow-hover:0 14px 36px rgba(22,35,58,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999;
+}
+.skip-link:focus{left:0}
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem 0;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--ink);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:var(--primary-soft);color:var(--primary-dark);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(31,111,235,.4);outline-offset:2px}
+.main-nav ul{display:flex;align-items:center;gap:1.4rem}
+.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  padding:.25rem 0;position:relative;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;
+  height:2px;border-radius:2px;background:var(--primary);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary);text-decoration:none}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{transform:scaleX(1)}
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(14,168,138,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(31,111,235,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:4rem 0 3.5rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--primary-soft);color:var(--primary-dark);
+  font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+  margin-bottom:1rem;border:1px solid #cfe0ff;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(14,168,138,.16)}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;
+  letter-spacing:-.5px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--primary)}
+.hero-text{
+  color:var(--ink-2);font-size:1.02rem;margin-bottom:1.6rem;max-width:34rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-primary:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#cfe0ff}
+.btn-ghost:hover{background:var(--primary-soft);transform:translateY(-2px);text-decoration:none}
+.btn-ghost:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem;color:var(--muted);font-size:.86rem}
+.hero-meta strong{display:block;color:var(--ink);font-size:1.2rem;font-weight:800;line-height:1.3}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow-hover);border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(255,255,255,.94);border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;box-shadow:var(--shadow);
+}
+.hero-badge .pulse{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(14,168,138,.5)}70%{box-shadow:0 0 0 9px rgba(14,168,138,0)}100%{box-shadow:0 0 0 0 rgba(14,168,138,0)}}
+/* 通用 section */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-tag{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);line-height:1.35;margin-bottom:.7rem}
+.section-head p{color:var(--muted);font-size:.98rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd4ff}
+/* 功能网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{padding:1.5rem}
+.feature .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:1.2rem;font-weight:800;
+  margin-bottom:.9rem;border:1px solid #cfe0ff;
+}
+.feature:nth-child(even) .icon{background:var(--accent-soft);color:#0a7a63;border-color:#bfeee4}
+.feature h3{font-size:1.08rem;margin-bottom:.5rem;line-height:1.45}
+.feature p{color:var(--ink-2);font-size:.93rem}
+/* 筛选区 */
+.toolbar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .85rem;
+}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink);
+}
+.search-box .s-ico{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary)}
+.tag-btn:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:2px}
+.tag-btn.is-active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.result-hint{color:var(--muted);font-size:.85rem;margin-bottom:1rem}
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.scene-card{overflow:hidden;display:flex;flex-direction:column}
+.scene-card img{aspect-ratio:16/10;width:100%;object-fit:cover}
+.scene-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.scene-body h3{font-size:1.02rem}
+.scene-body p{color:var(--ink-2);font-size:.9rem;flex:1}
+.scene-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem}
+.mini-actions{display:flex;gap:.45rem}
+.pill{
+  display:inline-block;background:var(--primary-soft);color:var(--primary-dark);
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;border:1px solid #d3e2ff;
+}
+.btn-icon{
+  width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;cursor:pointer;font-size:.95rem;color:var(--ink-2);
+  transition:all .18s ease;font-family:inherit;
+}
+.btn-icon:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+.btn-icon:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:2px}
+.btn-icon.is-liked{background:#ffe9ef;border-color:#ffb8c9;color:#d92e5e}
+.btn-icon.is-saved{background:var(--accent-soft);border-color:#a9e8db;color:#0a7a63}
+.count{font-size:.8rem;color:var(--muted);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:900;color:#c9d9f5;letter-spacing:1px;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-2)}
+/* 日志/资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow);
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;justify-content:space-between;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.news-item:hover{border-color:#bcd4ff;transform:translateX(3px)}
+.news-main{flex:1 1 320px}
+.news-main h3{font-size:1rem;margin-bottom:.35rem}
+.news-main p{color:var(--ink-2);font-size:.9rem}
+.news-date{color:var(--muted);font-size:.82rem;font-weight:700;white-space:nowrap}
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.9rem;
+}
+.quote p{color:var(--ink-2);font-size:.93rem}
+.quote cite{font-style:normal;font-weight:800;font-size:.9rem;color:var(--ink)}
+.quote cite small{display:block;color:var(--muted);font-weight:600;font-size:.8rem;margin-top:.15rem}
+.stars{color:#f2a93b;letter-spacing:2px;font-size:.95rem}
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1.05rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-q:focus-visible{outline:3px solid rgba(31,111,235,.35);outline-offset:-3px}
+.faq-q .chev{transition:transform .25s ease;color:var(--primary);font-size:1.1rem;flex:none}
+.faq-item.is-open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-2);font-size:.93rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1f6feb,#0ea88a);color:#fff;
+  border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(31,111,235,.28);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.7rem}
+.cta p{opacity:.94;max-width:38rem;margin:0 auto 1.5rem;font-size:.98rem}
+.cta .btn{background:#fff;color:var(--primary-dark)}
+.cta .btn:hover{background:#eef4ff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+/* 页脚 */
+.site-footer{background:#14213a;color:#c6d3ea;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{font-size:.88rem;opacity:.85}
+.footer-links{display:grid;gap:.55rem}
+.footer-links a{color:#c6d3ea;font-size:.88rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;opacity:.8;
+}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:12px;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.35);display:grid;place-items:center;
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.to-top.is-show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16233a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:all .28s ease;z-index:200;box-shadow:0 12px 30px rgba(22,35,58,.3);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-3,.scene-grid,.quotes{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.is-open{max-height:340px}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 1rem}
+  .main-nav a{display:block;padding:.75rem .2rem;border-bottom:1px solid #eef2f8}
+  .main-nav a::after{display:none}
+  .hero{padding:2.6rem 0 2.4rem}
+  section{padding:2.6rem 0}
+  .grid-3,.scene-grid,.quotes,.steps{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="ai生成视频神器 首页">
+      <span class="logo-mark" aria-hidden="true">AI</span>
+      <span>ai生成视频神器</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#scenes">创作场景</a></li>
+        <li><a href="#workflow">使用流程</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>面向创作者与团队的智能视频生成平台</span>
+        <h1>用 <span>ai生成视频神器</span> 把控每一步画面，让好视频更快成形</h1>
+        <p class="hero-text">
+          ai生成视频神器把脚本拆解、画面生成、配音字幕与成片导出放进同一条创作链路。无论你是自媒体作者、电商运营，还是企业品牌团队，都可以从一句话或一张参考图出发，快速得到结构完整、风格统一的视频作品，并随时回头修改细节。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">开始探索创作场景</a>
+          <a class="btn btn-ghost" href="#workflow">查看使用流程</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>9 类</strong>画面风格</div>
+          <div><strong>5 种</strong>输出比例</div>
+          <div><strong>4K</strong>成片清晰度</div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/vidgen2026/960/720" alt="创作者在ai生成视频神器的工作台中编排分镜与成片预览" width="960" height="720" loading="eager">
+        <figcaption class="hero-badge"><span class="pulse" aria-hidden="true"></span>分镜、配音、字幕同步生成</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="capability">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Core Capability</span>
+        <h2>为什么创作团队把 ai生成视频神器 当作主力工具</h2>
+        <p>从输入到交付，减少反复切换软件的时间，把注意力放回内容本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">✦</span>
+          <h3>文本生成画面</h3>
+          <p>输入一段场景描述，系统会自动补足镜头语言与光影提示，生成连贯的镜头序列，并提供多个候选版本供比较。</p>
+        </article>
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">◉</span>
+          <h3>参考图风格延续</h3>
+          <p>上传品牌视觉或参考图，ai生成视频神器会提取色彩与构图特征，让多个镜头保持一致，避免风格跳跃。</p>
+        </article>
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">♫</span>
+          <h3>配音与字幕一体化</h3>
+          <p>内置多音色朗读与逐句字幕对齐，支持语速、停顿与情绪调整，省去单独录制与手动对轴环节。</p>
+        </article>
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">⧉</span>
+          <h3>智能剪辑与节奏控制</h3>
+          <p>根据脚本段落自动分配镜头时长，识别冗余片段并给出裁剪建议，让成片节奏更贴近传播平台的习惯。</p>
+        </article>
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">◈</span>
+          <h3>多比例一次输出</h3>
+          <p>同一套内容可输出横屏、竖屏与方形版本，主体位置自动重排，不必为不同平台从头再做一次剪辑。</p>
+        </article>
+        <article class="card feature">
+          <span class="icon" aria-hidden="true">◎</span>
+          <h3>可追溯的版本管理</h3>
+          <p>每次生成都保留记录与参数，团队可以在历史版本之间对比，快速回到满意的一版继续精修。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作场景 + 搜索筛选 -->
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Scenes &amp; Presets</span>
+        <h2>不同创作目标，都有对应的场景预设</h2>
+        <p>选择标签或输入关键词，查看 ai生成视频神器 中常用的场景模板与适用人群。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="sceneSearch">
+          <span class="s-ico" aria-hidden="true">⌕</span>
+          <input id="sceneSearch" type="search" placeholder="搜索场景，例如：科普、电商、口播" autocomplete="off">
+        </label>
+        <div class="tags" id="tagGroup" role="group" aria-label="场景标签筛选">
+          <button class="tag-btn is-active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="短视频" type="button">短视频</button>
+          <button class="tag-btn" data-tag="电商" type="button">电商</button>
+          <button class="tag-btn" data-tag="知识" type="button">知识</button>
+          <button class="tag-btn" data-tag="品牌" type="button">品牌</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 个场景预设</p>
+
+      <div class="scene-grid" id="sceneGrid">
+        <article class="card scene-card" data-tags="短视频 知识" data-title="科普口播短视频">
+          <img src="https://picsum.photos/seed/scene-science/640/400" alt="ai生成视频神器为科普口播视频生成的知识讲解镜头" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">短视频 · 知识</span>
+            <h3>科普口播短视频</h3>
+            <p>输入知识点大纲即得到讲解镜头、图示动画与字幕，适合三分钟以内的知识分享内容。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞科普口播短视频" data-base="86">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏科普口播短视频">☆</button>
+              </div>
+              <span class="count like-count">86</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="电商 短视频" data-title="商品展示短片">
+          <img src="https://picsum.photos/seed/scene-ecom/640/400" alt="ai生成视频神器生成的商品细节展示与卖点字幕画面" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">电商 · 短视频</span>
+            <h3>商品展示短片</h3>
+            <p>围绕卖点顺序自动拆分镜头，突出材质、细节与使用场景，适配详情页与信息流投放。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞商品展示短片" data-base="128">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏商品展示短片">☆</button>
+              </div>
+              <span class="count like-count">128</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="品牌 短视频" data-title="品牌形象片">
+          <img src="https://picsum.photos/seed/scene-brand/640/400" alt="ai生成视频神器制作的品牌形象片片头与产品画面" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">品牌 · 短视频</span>
+            <h3>品牌形象片</h3>
+            <p>从品牌关键词出发，生成统一色调与叙事节拍的形象片，适合周年、发布与展会场景。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞品牌形象片" data-base="74">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏品牌形象片">☆</button>
+              </div>
+              <span class="count like-count">74</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="知识 短视频" data-title="课程导学片段">
+          <img src="https://picsum.photos/seed/scene-course/640/400" alt="ai生成视频神器生成的在线课程导学镜头与板书示意" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">知识 · 短视频</span>
+            <h3>课程导学片段</h3>
+            <p>把章节要点转成讲解节奏，自动生成开场、要点串讲与结尾引导，节省教师的备课时间。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞课程导学片段" data-base="97">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏课程导学片段">☆</button>
+              </div>
+              <span class="count like-count">97</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="电商 品牌" data-title="新品发布预热">
+          <img src="https://picsum.photos/seed/scene-launch/640/400" alt="ai生成视频神器生成的新品发布预热短片的倒计时与产品画面" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">电商 · 品牌</span>
+            <h3>新品发布预热</h3>
+            <p>以倒计时节奏串联悬念、亮点与预约引导，帮助发布周期内保持稳定的内容输出。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞新品发布预热" data-base="63">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏新品发布预热">☆</button>
+              </div>
+              <span class="count like-count">63</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card scene-card" data-tags="短视频 品牌" data-title="社媒日常更新">
+          <img src="https://picsum.photos/seed/scene-social/640/400" alt="ai生成视频神器生成的社交媒体日常更新短视频画面" width="640" height="400" loading="lazy">
+          <div class="scene-body">
+            <span class="pill">短视频 · 品牌</span>
+            <h3>社媒日常更新</h3>
+            <p>批量生成轻量内容，保持账号更新频率，同时通过模板统一视觉识别，降低运营门槛。</p>
+            <div class="scene-foot">
+              <div class="mini-actions">
+                <button class="btn-icon like-btn" type="button" aria-label="点赞社媒日常更新" data-base="112">♥</button>
+                <button class="btn-icon save-btn" type="button" aria-label="收藏社媒日常更新">☆</button>
+              </div>
+              <span class="count like-count">112</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>没有匹配的场景，换一个关键词试试，或点击“全部”查看所有预设。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用流程 -->
+  <section id="workflow">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Workflow</span>
+        <h2>四步完成一条视频，流程清晰可回退</h2>
+        <p>每条视频都保留中间步骤，任何一步不满意都可以单独调整后重新生成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>输入想法</h3>
+          <p>用自然语言写清主题、受众与情绪基调，系统会给出结构化建议，帮助你补全信息。</p>
+        </div>
+        <div class="step">
+          <h3>生成分镜</h3>
+          <p>ai生成视频神器自动拆分镜头并标注时长，可逐条替换画面、调整顺序或补充转场。</p>
+        </div>
+        <div class="step">
+          <h3>配音与字幕</h3>
+          <p>选择音色与语速，字幕自动对齐画面节奏，重点词句可单独高亮强调。</p>
+        </div>
+        <div class="step">
+          <h3>导出成片</h3>
+          <p>按平台选择比例与清晰度导出，同时保留工程文件，便于后续修改与二次分发。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="insights">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Insights</span>
+        <h2>围绕 ai生成视频神器 的近期观察</h2>
+        <p>来自创作一线的实践记录，关注工具变化如何影响内容生产方式。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-main">
+            <h3>竖屏内容的分镜重排正在成为标配</h3>
+            <p>越来越多团队在生成横屏成片后，会再输出一版竖屏版本。镜头主体自动重排减少了人工裁切的工作量，也让同一素材在不同平台之间复用更顺畅。</p>
+          </div>
+          <span class="news-date">2026-12-18</span>
+        </article>
+        <article class="news-item">
+          <div class="news-main">
+            <h3>参考图风格一致性比画面细节更受重视</h3>
+            <p>团队反馈显示，多镜头之间的风格稳定往往比单个镜头的精细度更影响成片观感。ai生成视频神器在这方面的提示词继承能力，正在成为筛选工具的重要指标。</p>
+          </div>
+          <span class="news-date">2026-12-09</span>
+        </article>
+        <article class="news-item">
+          <div class="news-main">
+            <h3>配音与字幕的对齐效率直接影响交付周期</h3>
+            <p>在知识类与课程类内容中，字幕对轴曾经占据大量时间。自动对齐加上逐句微调的模式，让制作周期明显缩短，也让创作者更愿意尝试较高的更新频率。</p>
+          </div>
+          <span class="news-date">2026-11-27</span>
+        </article>
+        <article class="news-item">
+          <div class="news-main">
+            <h3>版本记录让协作从“口头描述”回到“可对比”</h3>
+            <p>保留每次生成的参数与结果，使得修改意见可以直接指向具体版本，减少沟通往返。这对于多人参与的营销项目尤其有价值。</p>
+          </div>
+          <span class="news-date">2026-11-14</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section>
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">Voices</span>
+        <h2>使用者的真实反馈</h2>
+        <p>来自不同岗位的创作者，讲述他们如何把 ai生成视频神器 放进日常工作流。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <span class="stars" aria-label="评分 5 星">★★★★★</span>
+          <p>“以前做一条三分钟的知识视频，光画面素材就要找半天。现在先出分镜再替换画面，效率提升非常明显。”</p>
+          <cite>林知行<small>知识区内容创作者</small></cite>
+        </blockquote>
+        <blockquote class="quote">
+          <span class="stars" aria-label="评分 5 星">★★★★★</span>
+          <p>“我们做新品上新节奏很紧，多比例一次输出省掉了大量重复剪辑，团队可以把时间放在文案打磨上。”</p>
+          <cite>周沐阳<small>品牌运营负责人</small></cite>
+        </blockquote>
+        <blockquote class="quote">
+          <span class="stars" aria-label="评分 4 星">★★★★☆</span>
+          <p>“课程导学片段的自动对齐很好用，偶有需要手动微调的地方，但整体比过去省下了一半以上的时间。”</p>
+          <cite>苏婉清<small>在线课程制作老师</small></cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于 ai生成视频神器 的生成方式、输出规格与使用建议。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>ai生成视频神器 适合哪些人使用？</span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a"><p>适合自媒体作者、电商运营、品牌市场团队以及需要制作课程与培训内容的老师。只要能用文字描述清楚目标与受众，就可以从零开始生成一段结构完整的视频。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>生成一条 60 秒的视频大概需要多久？</span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a"><p>在常规模板下，60 秒内容的分镜与画面生成通常可在数分钟内完成，配音与字幕对齐会随后自动进行。若启用较高清晰度或更多候选版本，等待时间会相应增加。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以上传自己的参考图来统一风格吗？</span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a"><p>可以。上传参考图后，系统会提取色调、构图与质感特征，并在后续镜头生成中延续这些特征，帮助整套内容保持一致的视觉识别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>导出的成片可以用于商业发布吗？</span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a"><p>根据所使用的素材与音色授权范围而定。建议在导出前确认当前计划中包含的授权条款，并保留生成记录，便于后续使用与追溯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>生成结果不满意时应该怎么调整？</span>
+            <span class="chev" aria-hidden="true">⌄</span>
+          </button>
+          <div class="faq-a"><p>可以先回到分镜步骤，针对具体镜头补充描述或替换参考图，再单独重新生成该镜头。由于中间的每一步都被保留，不需要从头重做整条视频。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>把想法交给 ai生成视频神器，专注内容本身</h2>
+        <p>从脚本到成片，一条清晰可回退的创作链路，让你的下一个视频更快、更稳定地出现在观众面前。</p>
+        <div class="cta-actions">
+          <button class="btn" type="button" id="copyLinkBtn">复制页面链接</button>
+          <a class="btn" href="#capability">了解核心能力</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ai生成视频神器</h3>
+        <p>面向创作者与团队的智能视频生成平台，覆盖文生视频、图生视频与智能剪辑，帮助内容生产更高效、更稳定。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <div class="footer-links">
+          <a href="#capability">核心能力</a>
+          <a href="#scenes">创作场景</a>
+          <a href="#workflow">使用流程</a>
+          <a href="#insights">行业观察</a>
+        </div>
+      </div>
+      <div>
+        <h3>创作建议</h3>
+        <div class="footer-links">
+          <a href="#faq">常见问题</a>
+          <a href="#scenes">场景预设</a>
+          <a href="#top">返回顶部</a>
+        </div>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <div class="footer-links">
+          <a href="mailto:hello@aividtool.example">hello@aividtool.example</a>
+          <span>工作日 9:00 - 18:00</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ai生成视频神器 保留所有权利</span>
+      <span>智能视频创作 · 文生视频 · 图生视频 · 智能剪辑</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 场景搜索与标签筛选 */
+  var grid = document.getElementById('sceneGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.scene-card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultHint = document.getElementById('resultHint');
+  var searchInput = document.getElementById('sceneSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    resultHint.textContent = shown === 0 ? '没有匹配的场景预设' : ('共 ' + shown + ' 个场景预设');
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.scene-card');
+      var countEl = card.querySelector('.like-count');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      var cur = parseInt(countEl.textContent, 10) || base;
+      countEl.textContent = liked ? cur + 1 : cur - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为该场景点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
